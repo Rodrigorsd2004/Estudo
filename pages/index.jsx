@@ -4,7 +4,7 @@ function Home(){
     return(
         <div>
             <div>
-                <h1>HOME</h1>
+                <h1>HOME - pagina teste</h1>
                 <Contador />
             </div>
         </div>
