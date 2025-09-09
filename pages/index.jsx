@@ -2,7 +2,8 @@ function Home(){
     return(
         <div>
             <div>
-                <h1>Página nova</h1>
+                <div>Pagina teste</div>
+                <div className="bg-blue-500 text-white p-4">Tailwind funcionando!</div>
             </div>
         </div>
     )}
